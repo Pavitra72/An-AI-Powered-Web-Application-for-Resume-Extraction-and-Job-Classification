@@ -1,0 +1,17 @@
+node_modules/
+.env
+.env.*
+!.env.example
+dist/
+build/
+*.log
+**/Resumes/
+**/uploads/
+**/parsed_resumes.csv
+**/parsed_resumes.json
+**/Resume.csv
+**/.env
+**/.env.*
+!**/.env.example
+**/__pycache__/
+**/venv/
